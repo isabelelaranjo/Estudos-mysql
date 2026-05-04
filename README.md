@@ -1,2 +1,2 @@
 # Estudos-mysql
-Repositório de estudos em Programação de Banco de Dados (MySQL/PL-SQL). Inclui a implementação de Stored Procedures, Funções, Cursores e Administração de Usuários desenvolvidos no curso de ADS do Senac SP.
+Olá! Eu sou a Isabele. Atualmente estou no segundo semestre de Análise e Desenvolvimento de Sistemas (ADS) no Senac São Paulo e este repositório será o meu "diário de estudante" na jornada pelo mundo dos dados. Acompanhe comigo meus aprendizados e evolução! 
